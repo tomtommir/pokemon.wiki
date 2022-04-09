@@ -1,1 +1,1 @@
-My first Vue JS Project. Worked with the PokeAPI (https://pokeapi.co/)
+My first Vue JS project. Worked with the PokeAPI (https://pokeapi.co/)
